@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <title>知径 · 个人学习地图</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="mark.svg" />
+  </head>
+  <body class="locked">
+    <div id="gate">
+      <form id="unlock">
+        <div class="gatebrand"><img src="mark.svg" alt="" width="36">知径</div>
+        <h1>解锁学习空间</h1>
+        <p>输入学习密钥即可进入，无需登录 ChatGPT。密钥只在当前浏览器内使用。</p>
+        <label class="field">学习密钥
+          <input id="passkey" type="password" autocomplete="off" required placeholder="粘贴你的学习密钥" autofocus>
+        </label>
+        <button class="primary" type="submit">进入学习空间</button>
+        <small role="alert" id="keyError"></small>
+        <div class="gatefoot">本地保存 · 设备之间不会自动同步</div>
+      </form>
+    </div>
+    <script src="vendor/icons/lucide.min.js"></script>
+    <script src="vendor/ace/ace.js"></script>
+    <script src="vendor/ace/ext-language_tools.js"></script>
+    <script src="vault.js?v=3"></script>
+  </body>
+</html>
